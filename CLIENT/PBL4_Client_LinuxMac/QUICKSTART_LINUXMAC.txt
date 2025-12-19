@@ -1,0 +1,104 @@
+═══════════════════════════════════════════════════════════════
+  🐧🍎 PBL4 CLIENT - LINUX/MAC QUICK START
+  📋 5 SIMPLE STEPS
+═══════════════════════════════════════════════════════════════
+
+
+┌───────────────────────────────────────────────────────────────┐
+│ STEP 1: MAKE SCRIPTS EXECUTABLE                               │
+└───────────────────────────────────────────────────────────────┘
+
+  Open Terminal, navigate to this folder, then:
+  
+  chmod +x setup.sh run_client.sh
+
+
+┌───────────────────────────────────────────────────────────────┐
+│ STEP 2: CREATE VIRTUAL ENVIRONMENT (RECOMMENDED)              │
+└───────────────────────────────────────────────────────────────┘
+
+  # Create virtual environment named 'myenv'
+  python3 -m venv myenv
+
+  # Activate virtual environment
+  source myenv/bin/activate
+
+  💡 You'll see (myenv) prefix in your terminal prompt
+
+
+┌───────────────────────────────────────────────────────────────┐
+│ STEP 3: RUN SETUP (ONE TIME ONLY)                            │
+└───────────────────────────────────────────────────────────────┘
+
+  ./setup.sh
+  
+  ⏳ Wait 30-60 seconds
+  ✅ Done!
+
+
+┌───────────────────────────────────────────────────────────────┐
+│ STEP 4: RUN CLIENT                                            │
+└───────────────────────────────────────────────────────────────┘
+
+  # Make sure virtual environment is activated first!
+  source myenv/bin/activate
+  
+  ./run_client.sh
+
+
+┌───────────────────────────────────────────────────────────────┐
+│ STEP 5: CONFIGURE (FIRST TIME ONLY)                           │
+└───────────────────────────────────────────────────────────────┘
+
+  A window will pop up. Fill in:
+
+  Server IP:         [Ask your admin]
+  Server Port:       4001
+  File Recv Port:    4002
+  Sync Folder:       [Click "Browse"]
+
+  Then click: "Save & Start"
+
+
+═══════════════════════════════════════════════════════════════
+  🎉 DONE! CLIENT IS RUNNING!
+═══════════════════════════════════════════════════════════════
+
+
+⚠️  TROUBLESHOOTING
+═══════════════════════════════════════════════════════════════
+
+  Problem: "Python not found"
+  Solution: sudo apt install python3 python3-pip (Ubuntu)
+           brew install python3 (macOS)
+
+  Problem: "Permission denied"
+  Solution: chmod +x setup.sh run_client.sh
+
+  Problem: "No module named 'tkinter'"
+  Solution: sudo apt install python3-tk (Linux)
+           brew reinstall python-tk (macOS)
+
+
+═══════════════════════════════════════════════════════════════
+  💡 TIPS
+═══════════════════════════════════════════════════════════════
+
+  • Always activate virtual environment: source myenv/bin/activate
+  • Keep terminal open while client runs
+  • To stop: Press Ctrl+C
+  • To reconfigure: rm client_config.json
+  • To deactivate virtual environment: deactivate
+
+
+═══════════════════════════════════════════════════════════════
+  📞 NEED HELP?
+═══════════════════════════════════════════════════════════════
+
+  Read: README_LINUXMAC.md (more detailed)
+
+
+═══════════════════════════════════════════════════════════════
+  🐧🍎 FOR LINUX & MAC USERS ONLY
+═══════════════════════════════════════════════════════════════
+

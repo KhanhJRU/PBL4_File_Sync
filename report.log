@@ -1,0 +1,129 @@
+2025-12-18 17:53:52 [92m✅ [SERVER] Listening for reports on port 4001[0m
+2025-12-18 17:53:52 [92m✅ [WEB] Web UI running on http://0.0.0.0:8080[0m
+2025-12-18 17:57:57 [API] Returning 200 history records
+2025-12-18 18:00:05 [SERVER] ⚠️  Client 192.168.0.102 is INACTIVE. No sync allowed.
+2025-12-18 18:03:00 [SERVER] Initial sync from 192.168.1.26: 19 files, 0 missing
+2025-12-18 18:04:04 [SERVER] Initial sync from 192.168.180.137: 17 files, 0 missing
+2025-12-18 18:05:39 [API] Returning 200 history records
+2025-12-18 18:06:23 [API] Returning 200 history records
+2025-12-18 18:06:24 [SERVER] Modified file (streamed): video/WIN_20240909_22_18_28_Pro.mp4 from 192.168.0.102 (70591760 bytes)
+2025-12-18 18:06:24 [HISTORY] 📝 Attempting to log: event=modified, path=video/WIN_20240909_22_18_28_Pro.mp4, client=192.168.0.102, size=70591760
+2025-12-18 18:06:24 [HISTORY] ✅ Successfully logged modified event: video/WIN_20240909_22_18_28_Pro.mp4 from 192.168.0.102
+2025-12-18 18:06:26 [API] Returning 200 history records
+2025-12-18 18:06:28 [SERVER] ERROR sending file to 192.168.1.152: timed out
+2025-12-18 18:06:31 [SERVER] ERROR sending file to 192.168.180.138: timed out
+2025-12-18 18:06:34 [SERVER] ERROR sending file to 192.168.1.21: timed out
+2025-12-18 18:07:30 [API] Returning 200 history records
+2025-12-18 18:07:33 [API] Returning 200 history records
+2025-12-18 18:07:34 [API] Returning 200 history records
+2025-12-18 18:07:35 [API] Returning 200 history records
+2025-12-18 18:08:24 [HISTORY] 📝 Attempting to log: event=modified, path=text/New Tài liệu văn bản.txt, client=192.168.0.102, size=0
+2025-12-18 18:08:24 [HISTORY] ✅ Successfully logged modified event: text/New Tài liệu văn bản.txt from 192.168.0.102
+2025-12-18 18:08:27 [SERVER] ERROR sending file to 192.168.1.152: timed out
+2025-12-18 18:08:28 [SERVER] Renamed: deleted old file ./STORAGE/text/New Tài liệu văn bản.txt
+2025-12-18 18:08:28 [SERVER] Renamed: created new file text/TextPBL4.txt
+2025-12-18 18:08:28 [HISTORY] 📝 Attempting to log: event=renamed, path=text/New Tài liệu văn bản.txt → text/TextPBL4.txt, client=192.168.0.102, size=0
+2025-12-18 18:08:28 [HISTORY] ✅ Successfully logged renamed event: text/New Tài liệu văn bản.txt → text/TextPBL4.txt from 192.168.0.102
+2025-12-18 18:08:30 [SERVER] ERROR sending file to 192.168.180.138: timed out
+2025-12-18 18:08:31 [SERVER] ERROR sending file to 192.168.1.152: timed out
+2025-12-18 18:08:33 [SERVER] ERROR sending file to 192.168.1.21: timed out
+2025-12-18 18:08:34 [SERVER] ERROR sending file to 192.168.1.152: timed out
+2025-12-18 18:08:37 [SERVER] ERROR sending file to 192.168.180.138: timed out
+2025-12-18 18:08:40 [SERVER] ERROR sending file to 192.168.180.138: timed out
+2025-12-18 18:08:43 [SERVER] ERROR sending file to 192.168.1.21: timed out
+2025-12-18 18:08:44 [HISTORY] 📝 Attempting to log: event=modified, path=text/TextPBL4.txt, client=192.168.0.102, size=29
+2025-12-18 18:08:44 [HISTORY] ✅ Successfully logged modified event: text/TextPBL4.txt from 192.168.0.102
+2025-12-18 18:08:46 [SERVER] ERROR sending file to 192.168.1.21: timed out
+2025-12-18 18:08:47 [SERVER] ERROR sending file to 192.168.1.152: timed out
+2025-12-18 18:08:50 [SERVER] ERROR sending file to 192.168.180.138: timed out
+2025-12-18 18:08:53 [SERVER] ERROR sending file to 192.168.1.21: timed out
+2025-12-18 18:09:53 [SERVER] Renamed: deleted old file ./STORAGE/video/WIN_20240909_22_18_28_Pro.mp4
+2025-12-18 18:09:53 [SERVER] Renamed: created new file (streamed) video/video_guitar.mp4
+2025-12-18 18:09:53 [HISTORY] 📝 Attempting to log: event=renamed, path=video/WIN_20240909_22_18_28_Pro.mp4 → video/video_guitar.mp4, client=192.168.0.102, size=70591760
+2025-12-18 18:09:53 [HISTORY] ✅ Successfully logged renamed event: video/WIN_20240909_22_18_28_Pro.mp4 → video/video_guitar.mp4 from 192.168.0.102
+2025-12-18 18:09:55 [API] Returning 200 history records
+2025-12-18 18:09:56 [SERVER] ERROR sending file to 192.168.1.152: timed out
+2025-12-18 18:09:57 [SERVER] Modified file (streamed): video/video_guitar.mp4 from 192.168.0.102 (70591760 bytes)
+2025-12-18 18:09:57 [HISTORY] 📝 Attempting to log: event=modified, path=video/video_guitar.mp4, client=192.168.0.102, size=70591760
+2025-12-18 18:09:57 [HISTORY] ✅ Successfully logged modified event: video/video_guitar.mp4 from 192.168.0.102
+2025-12-18 18:09:59 [SERVER] ERROR sending file to 192.168.1.152: timed out
+2025-12-18 18:10:01 [SERVER] ERROR sending file to 192.168.1.152: timed out
+2025-12-18 18:10:02 [SERVER] ERROR sending file to 192.168.180.138: timed out
+2025-12-18 18:10:04 [SERVER] ERROR sending file to 192.168.180.138: timed out
+2025-12-18 18:10:05 [API] Returning 200 history records
+2025-12-18 18:10:05 [SERVER] ERROR sending file to 192.168.180.138: timed out
+2025-12-18 18:10:07 [SERVER] ERROR sending file to 192.168.1.21: timed out
+2025-12-18 18:10:08 [SERVER] ERROR sending file to 192.168.1.21: timed out
+2025-12-18 18:10:11 [SERVER] ERROR sending file to 192.168.1.21: timed out
+2025-12-18 18:10:25 [API] Returning 200 history records
+2025-12-18 18:11:07 [API] Returning 200 history records
+2025-12-18 18:12:46 [HISTORY] 📝 Attempting to log: event=modified, path=video/WIN_20240909_22_22_11_Pro (Copy).mp4, client=192.168.180.137, size=7408531
+2025-12-18 18:12:46 [HISTORY] ✅ Successfully logged modified event: video/WIN_20240909_22_22_11_Pro (Copy).mp4 from 192.168.180.137
+2025-12-18 18:12:50 [SERVER] ERROR sending file to 192.168.1.152: timed out
+2025-12-18 18:12:53 [SERVER] ERROR sending file to 192.168.180.138: timed out
+2025-12-18 18:12:54 [HISTORY] 📝 Attempting to log: event=modified, path=video/WIN_20240909_22_22_11_Pro (Copy).mp4, client=192.168.0.102, size=7408531
+2025-12-18 18:12:54 [HISTORY] ✅ Successfully logged modified event: video/WIN_20240909_22_22_11_Pro (Copy).mp4 from 192.168.0.102
+2025-12-18 18:12:55 [API] Returning 200 history records
+2025-12-18 18:12:56 [SERVER] ERROR sending file to 192.168.1.21: timed out
+2025-12-18 18:12:57 [SERVER] ERROR sending file to 192.168.1.152: timed out
+2025-12-18 18:13:00 [SERVER] ERROR sending file to 192.168.180.138: timed out
+2025-12-18 18:13:03 [SERVER] ERROR sending file to 192.168.1.21: timed out
+2025-12-18 18:13:15 [API] Returning 200 history records
+2025-12-18 18:13:15 [API] Returning 200 history records
+2025-12-18 18:13:16 [API] Returning 200 history records
+2025-12-18 18:15:22 [SERVER] ERROR in handle_report from ('192.168.0.102', 54400): recv_exact: expected 7408531 bytes, got 7107280
+2025-12-18 18:15:25 [API] Returning 200 history records
+2025-12-18 18:15:38 [API] Returning 200 history records
+2025-12-18 18:15:41 [API] Returning 200 history records
+2025-12-18 18:15:42 [API] Returning 200 history records
+2025-12-18 18:15:42 [API] Returning 200 history records
+2025-12-18 18:15:42 [API] Returning 200 history records
+2025-12-18 18:15:42 [API] Returning 200 history records
+2025-12-18 18:15:42 [API] Returning 200 history records
+2025-12-18 18:15:43 [API] Returning 200 history records
+2025-12-18 18:15:43 [API] Returning 200 history records
+2025-12-18 18:15:43 [API] Returning 200 history records
+2025-12-18 18:15:43 [API] Returning 200 history records
+2025-12-18 18:15:43 [API] Returning 200 history records
+2025-12-18 18:15:44 [API] Returning 200 history records
+2025-12-18 18:15:44 [API] Returning 200 history records
+2025-12-18 18:15:44 [API] Returning 200 history records
+2025-12-18 18:15:44 [API] Returning 200 history records
+2025-12-18 18:16:16 [HISTORY] 📝 Attempting to log: event=deleted, path=video/WIN_20240909_22_22_11_Pro (Copy 2).mp4, client=192.168.180.137, size=0
+2025-12-18 18:16:16 [HISTORY] ✅ Successfully logged deleted event: video/WIN_20240909_22_22_11_Pro (Copy 2).mp4 from 192.168.180.137
+2025-12-18 18:16:16 [SERVER] Deleted file: ./STORAGE/video/WIN_20240909_22_22_11_Pro (Copy).mp4
+2025-12-18 18:16:16 [HISTORY] 📝 Attempting to log: event=deleted, path=video/WIN_20240909_22_22_11_Pro (Copy).mp4, client=192.168.180.137, size=0
+2025-12-18 18:16:16 [HISTORY] ✅ Successfully logged deleted event: video/WIN_20240909_22_22_11_Pro (Copy).mp4 from 192.168.180.137
+2025-12-18 18:16:16 [HISTORY] 📝 Attempting to log: event=deleted, path=video/WIN_20240909_22_22_11_Pro (Copy).mp4, client=192.168.0.102, size=0
+2025-12-18 18:16:16 [HISTORY] ✅ Successfully logged deleted event: video/WIN_20240909_22_22_11_Pro (Copy).mp4 from 192.168.0.102
+2025-12-18 18:16:19 [SERVER] ERROR sending file to 192.168.1.152: timed out
+2025-12-18 18:16:19 [SERVER] ERROR sending file to 192.168.1.152: timed out
+2025-12-18 18:16:20 [SERVER] ERROR sending file to 192.168.1.152: timed out
+2025-12-18 18:16:22 [SERVER] ERROR sending file to 192.168.180.138: timed out
+2025-12-18 18:16:23 [SERVER] ERROR sending file to 192.168.180.138: timed out
+2025-12-18 18:16:23 [SERVER] ERROR sending file to 192.168.180.138: timed out
+2025-12-18 18:16:25 [SERVER] ERROR sending file to 192.168.1.21: timed out
+2025-12-18 18:16:26 [SERVER] ERROR sending file to 192.168.1.21: timed out
+2025-12-18 18:16:26 [SERVER] ERROR sending file to 192.168.1.21: timed out
+2025-12-18 18:17:04 [HISTORY] 📝 Attempting to log: event=modified, path=video/WIN_20240909_22_22_11_Pro (Copy).mp4, client=192.168.1.26, size=7408531
+2025-12-18 18:17:04 [HISTORY] ✅ Successfully logged modified event: video/WIN_20240909_22_22_11_Pro (Copy).mp4 from 192.168.1.26
+2025-12-18 18:17:07 [SERVER] ERROR sending file to 192.168.1.152: timed out
+2025-12-18 18:17:10 [SERVER] ERROR sending file to 192.168.180.138: timed out
+2025-12-18 18:17:11 [HISTORY] 📝 Attempting to log: event=modified, path=video/WIN_20240909_22_22_11_Pro (Copy).mp4, client=192.168.0.102, size=7408531
+2025-12-18 18:17:11 [HISTORY] ✅ Successfully logged modified event: video/WIN_20240909_22_22_11_Pro (Copy).mp4 from 192.168.0.102
+2025-12-18 18:17:14 [SERVER] ERROR sending file to 192.168.1.21: timed out
+2025-12-18 18:17:16 [SERVER] ERROR sending file to 192.168.1.152: timed out
+2025-12-18 18:17:19 [SERVER] ERROR sending file to 192.168.180.138: timed out
+2025-12-18 18:17:22 [API] Returning 200 history records
+2025-12-18 18:17:22 [SERVER] ERROR sending file to 192.168.1.21: timed out
+2025-12-18 18:17:32 [API] Returning 200 history records
+2025-12-18 18:17:32 [API] Returning 200 history records
+2025-12-18 18:18:02 [API] Returning 200 history records
+2025-12-18 18:18:40 [API] Returning 200 history records
+2025-12-18 18:19:10 [API] Returning 200 history records
+2025-12-18 18:19:10 [API] Returning 200 history records
+2025-12-18 18:29:32 [API] Returning 200 history records
+2025-12-18 18:29:42 [API] Returning 200 history records
+2025-12-18 18:30:18 [API] Returning 200 history records
+2025-12-18 18:40:30 [API] Returning 200 history records
+2025-12-18 18:53:52 [CLEANUP] Removed 4 expired sessions

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - File Sync System</title>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>📁 File Synchronization Dashboard</h1>
+            <div class="header-actions">
+                <span class="user-info">👤 {{username}}</span>
+                <a href="/clients" class="btn btn-secondary">⚙️ Manage Clients</a>
+                <a href="/history" class="btn btn-secondary">📊 History</a>
+                <a href="/logout" class="btn btn-danger">🚪 Logout</a>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <!-- Clients Section -->
+            <section class="card">
+                <h2>🖥️ Connected Clients</h2>
+                <div class="table-responsive">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Client Name</th>
+                                <th>IP Address</th>
+                                <th>Connection</th>
+                                <th>Last Seen</th>
+                            </tr>
+                        </thead>
+                        <tbody id="clients-tbody">
+                            {{client_rows}}
+                        </tbody>
+                    </table>
+                </div>
+                <div id="clients-more-container" class="more-container">
+                    <button id="clients-more-btn" class="btn btn-secondary more-btn" onclick="toggleClientsMore()">
+                        Show More
+                    </button>
+                </div>
+            </section>
+
+            <!-- Files Section -->
+            <section class="card">
+                <h2>📂 Synchronized Files</h2>
+                <div class="table-responsive">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>File Path</th>
+                                <th>Size</th>
+                                <th>Last Modified</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="files-tbody">
+                            {{file_rows}}
+                        </tbody>
+                    </table>
+                </div>
+                <div id="files-more-container" class="more-container">
+                    <button id="files-more-btn" class="btn btn-secondary more-btn" onclick="toggleFilesMore()">
+                        Show More
+                    </button>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="/static/js/dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+# PBL4 - File Synchronization Client
+# Python Dependencies
+
+# File system monitoring
+watchdog>=3.0.0
+
+# Optional: Better GUI theme (if needed)
+# ttkthemes>=3.2.2
+

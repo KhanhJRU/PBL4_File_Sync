@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>History - File Sync System</title>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>📊 File Change History & Statistics</h1>
+            <div class="header-actions">
+                <span class="user-info">👤 {{username}}</span>
+                <a href="/" class="btn btn-secondary">🏠 Dashboard</a>
+                <a href="/clients" class="btn btn-secondary">⚙️ Manage Clients</a>
+                <a href="/logout" class="btn btn-danger">🚪 Logout</a>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <!-- Statistics Section -->
+            <section class="card">
+                <div class="chart-header">
+                    <h2>📈 Statistics per Client</h2>
+                    <button id="toggleChartBtn" class="btn btn-secondary" onclick="toggleChart()">
+                        📊 Show Chart
+                    </button>
+                </div>
+                
+                <!-- Chart Container (hidden by default) -->
+                <div id="chartContainer" class="chart-container hidden">
+                    <canvas id="statsChart"></canvas>
+                </div>
+                
+                <div class="table-responsive">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Client IP</th>
+                                <th>Modified</th>
+                                <th>Deleted</th>
+                                <th>Other</th>
+                            </tr>
+                        </thead>
+                        <tbody id="stats_rows">
+                            {{stats_rows}}
+                        </tbody>
+                    </table>
+                </div>
+                <div id="stats-more-container" class="more-container">
+                    <button id="stats-more-btn" class="btn btn-secondary more-btn" onclick="toggleStatsMore()">
+                        Show More
+                    </button>
+                </div>
+            </section>
+
+            <!-- Recent Changes Section -->
+            <section class="card">
+                <h2>🕒 Recent Changes</h2>
+                <div class="table-responsive">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Time</th>
+                                <th>Client IP</th>
+                                <th>Event</th>
+                                <th>File</th>
+                                <th>Size</th>
+                            </tr>
+                        </thead>
+                        <tbody id="history_rows">
+                            {{history_rows}}
+                        </tbody>
+                    </table>
+                </div>
+                <div id="history-more-container" class="more-container">
+                    <button id="history-more-btn" class="btn btn-secondary more-btn" onclick="toggleHistoryMore()">
+                        Show More
+                    </button>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Chart.js - chỉ load khi cần -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+    <script src="/static/js/history.js"></script>
+</body>
+</html>

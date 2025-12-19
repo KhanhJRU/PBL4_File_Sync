@@ -1,0 +1,65 @@
+═══════════════════════════════════════════════════════════════
+  🪟 PBL4 CLIENT - WINDOWS QUICK START
+  📋 3 SIMPLE STEPS
+═══════════════════════════════════════════════════════════════
+
+
+┌───────────────────────────────────────────────────────────────┐
+│ STEP 1: SETUP (ONE TIME ONLY)                                │
+└───────────────────────────────────────────────────────────────┘
+
+  Double-click: setup.bat
+  
+  ⏳ Wait 30-60 seconds
+  ✅ Done!
+
+
+┌───────────────────────────────────────────────────────────────┐
+│ STEP 2: RUN CLIENT                                            │
+└───────────────────────────────────────────────────────────────┘
+
+  Double-click: run_client.bat
+
+
+┌───────────────────────────────────────────────────────────────┐
+│ STEP 3: CONFIGURE (FIRST TIME ONLY)                           │
+└───────────────────────────────────────────────────────────────┘
+
+  A window will pop up. Fill in:
+
+  Server IP:         [Ask your admin]
+  Server Port:       4001
+  File Recv Port:    4002
+  Sync Folder:       [Click "Browse"]
+
+  Then click: "Save & Start"
+
+
+═══════════════════════════════════════════════════════════════
+  🎉 DONE! CLIENT IS RUNNING!
+═══════════════════════════════════════════════════════════════
+
+
+⚠️  TROUBLESHOOTING
+═══════════════════════════════════════════════════════════════
+
+  Problem: "Python not found"
+  Solution: Install Python from python.org
+           Make sure to check "Add Python to PATH"
+
+  Problem: Want to check system first
+  Solution: Double-click: check_system.bat
+
+
+═══════════════════════════════════════════════════════════════
+  📞 NEED HELP?
+═══════════════════════════════════════════════════════════════
+
+  Read: README_WINDOWS.md (more detailed)
+  Run: check_system.bat (check requirements)
+
+
+═══════════════════════════════════════════════════════════════
+  🪟 FOR WINDOWS USERS ONLY
+═══════════════════════════════════════════════════════════════
+
